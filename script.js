@@ -3,8 +3,8 @@
 const PROFILE = {
   email: "abdulbasit20081022@gmail.com",
   linkedin: "",
-  github: "https://github.com/basitabdul-tech/basitabdul.github.io",
-  cv: "assets/Abdul-Basit-CV-PLACEHOLDER.pdf"
+  github: "https://github.com/basitabdul-tech",
+  vercel: "https://basitabdulgithubio.vercel.app"
 };
 
 const menuButton = document.querySelector(".menu-toggle");
@@ -36,9 +36,7 @@ function enableLink(id, url) {
 if (PROFILE.email) enableLink("email-link", `mailto:${PROFILE.email}`);
 if (PROFILE.linkedin) enableLink("linkedin-link", PROFILE.linkedin);
 if (PROFILE.github) enableLink("github-link", PROFILE.github);
-
-const cvLink = document.querySelector('a[download]');
-if (cvLink && PROFILE.cv) cvLink.href = PROFILE.cv;
+if (PROFILE.vercel) enableLink("vercel-link", PROFILE.vercel);
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
